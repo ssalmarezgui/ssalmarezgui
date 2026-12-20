@@ -81,7 +81,8 @@ Je construis des systèmes critiques **sûrs** et **explicables** :
 
 | Formation | Organisme | Date | Vérification |
 |---|---|---|---|
-| ![DataCamp](https://img.shields.io/badge/Introduction%20to%20n8n-DataCamp-03EF62?logo=datacamp&logoColor=white) | DataCamp | 12/2026 | [Voir](https://www.datacamp.com/completed/statement-of-accomplishment/course/82724990234a8254a29cc6186046d59a359cb954) |
+| ![DataCamp](https://img.shields.io/badge/Designing%20Agentic%20Systems%20with%20LangChain-DataCamp-03EF62?logo=datacamp&logoColor=white) | DataCamp | 12/2026 | [Voir](https://www.datacamp.com/statement-of-accomplishment/course/ee3dce26132780738561c31ff63c8bba82f78abd?raw=1) |
+| ![DataCamp](https://img.shields.io/badge/Introduction%20to%20Workflow%20Automation%20with%20n8n-DataCamp-03EF62?logo=datacamp&logoColor=white) | DataCamp | 12/2026 | [Voir](https://www.datacamp.com/statement-of-accomplishment/course/82724990234a8254a29cc6186046d59a359cb954?raw=1) |
 | ![DataCamp](https://img.shields.io/badge/Introduction%20to%20Power%20BI-DataCamp-03EF62?logo=datacamp&logoColor=white) | DataCamp | 10/2026 | [Voir](https://www.datacamp.com/statement-of-accomplishment/course/831d2d97e6b8a647b101cac52f3bc1cb3c104d03?raw=1) |
 | ![DataCamp](https://img.shields.io/badge/Working%20with%20the%20OpenAI%20API-DataCamp-03EF62?logo=datacamp&logoColor=white) | DataCamp | 10/2026 | [Voir](https://www.datacamp.com/statement-of-accomplishment/course/349f7ae0a6646d509b5b838f0d05654b7dd6f3d0?raw=1) |
 | ![Cisco](https://img.shields.io/badge/Introduction%20to%20Cybersecurity-Cisco%20Networking%20Academy-1BA0D7?logo=cisco&logoColor=white) | Cisco Networking Academy | 03/2026 | [Voir](TODO-lien-cisco) |
